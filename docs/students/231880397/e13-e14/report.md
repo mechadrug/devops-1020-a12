@@ -86,14 +86,14 @@
 ## 未完成与限制
 
 - 本人未执行 B12 远端消费，也未提供 B12 签收；`integration.csv` 中 B 侧状态不属于本人结论
-- 共同 PR 已合并，但本人个人 PR 的审查与最终 CI 以文末记录为准；本人不合并 PR、不创建或移动 `v0.9-rc`
+- 共同 PR 已合并；本人个人 PR 的 8 项 CI 全绿，但**尚无同伴正式 Review**，本人不自行合并；不创建或移动 `v0.9-rc`
 - 分配主机 3.5 GiB 内存低于旧 doctor 的 4 GiB 阈值，本人未修改阈值或把环境自检写成通过
 - 四服务使用课程固定样例；A/B 实际项目的四服务结果引用主责证据，不冒充本人运行
 - 接收端测试只锁定当前错误消息片段，若重构措辞需同步更新
 
 ## 个人 PR 与 CI
 
-PR：https://github.com/mechadrug/devops-1020-a12/pull/22
+PR：https://github.com/mechadrug/devops-1020-a12/pull/22（`open`，base `main`；截至本报告提交时无同伴 Review，CI 全绿）
 
 分支 head `649e2ce0f044cda9d66b4449afc002411d209a71`（本人测试 + 三份个人文档）的 8 项检查全部成功，push 与 pull_request 各触发 4 个 workflow：
 
