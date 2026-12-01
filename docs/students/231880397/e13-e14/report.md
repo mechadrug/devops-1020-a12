@@ -104,7 +104,7 @@ PR：https://github.com/mechadrug/devops-1020-a12/pull/22（`open`，base `main`
 | E11–E12 integration | [46655324849](https://github.com/mechadrug/devops-1020-a12/actions/runs/46655324849) | [46655456624](https://github.com/mechadrug/devops-1020-a12/actions/runs/46655456624) |
 | E13–E14 integration gate（contracts + four-services） | [46655324779](https://github.com/mechadrug/devops-1020-a12/actions/runs/46655324779) | [46655456617](https://github.com/mechadrug/devops-1020-a12/actions/runs/46655456617) |
 
-本人分支不修改任何功能代码，CI 覆盖接口契约、四服务 E2E、密钥扫描与 E7/E8–E10/E11–E12 回归。本报告写完后另有一次仅文档提交，其 CI 结果见 PR 页面与课程包 `github/checks-final-*.json`；最终源码快照 SHA 以 `provenance.json` 为准。
+本人分支不修改任何功能代码，CI 覆盖接口契约、四服务 E2E、密钥扫描与 E7/E8–E10/E11–E12 回归。`649e2ce` 之后的提交只改文档；该提交本身以及后续文档提交的 CI 结果见 PR 页面与课程包 `github/checks-final-*.json`；最终源码快照 SHA 以 `provenance.json` 为准。
 
 推送方式说明：课程服务器到 `github.com` 的 HTTPS 时通时断（多次 `TLS connect error`），本人提交在服务器生成后，经本人电脑上的仓库与 GitHub 账号 `r4df1sh423` 推送；提交作者仍为 `231880397 <231880397@localhost>`。
 
